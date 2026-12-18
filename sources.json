@@ -1,0 +1,68 @@
+[
+  {
+    "file": "合肥工业大学研究生学位论文写作规范.doc",
+    "source": "https://qjxy.hfut.edu.cn/info/1092/1489.htm",
+    "url": "https://qjxy.hfut.edu.cn/__local/C/18/94/FB8EBA0D10DBBEF55918A976A72_C39B1870_19400.doc?e=.doc",
+    "sha256": "0ebab85e5bf4976e41dc5923c8985fb7fe03e44cc0df4c814abbadd4e0c3a8cb"
+  },
+  {
+    "file": "博士学位论文写作规范示例.rar",
+    "source": "https://qjxy.hfut.edu.cn/info/1092/1489.htm",
+    "url": "https://qjxy.hfut.edu.cn/__local/3/60/B5/51497EC92B147EB0522CCB88AD8_A1C9C2E1_1B56B.rar?e=.rar",
+    "sha256": "e1555298f16b6c2617aa744cca5f8428199b3dd5fb332aa7cb9ba4102b4f3b65"
+  },
+  {
+    "file": "学术硕士学位论文写作规范示例.rar",
+    "source": "https://qjxy.hfut.edu.cn/info/1092/1489.htm",
+    "url": "https://qjxy.hfut.edu.cn/__local/4/73/87/DEFD15C3C8347B2E841EB02EBF7_B57CA935_18EC9.rar?e=.rar",
+    "sha256": "8db423a751c7eb4706340a5dd4c3016cb739fd5b11029444dbd912c24bc80153"
+  },
+  {
+    "file": "专业硕士学位论文写作规范示例.rar",
+    "source": "https://qjxy.hfut.edu.cn/info/1092/1489.htm",
+    "url": "https://qjxy.hfut.edu.cn/__local/1/CF/F5/09A62ABBAA426134DA4BB5E2B8D_652346F0_19062.rar?e=.rar",
+    "sha256": "b169ded8ad7165f3fa2c57fd7cddc3d8d429e4891b79041941b96d86ca494929"
+  },
+  {
+    "file": "附件五、本科毕业设计（论文）写作规范示例.doc",
+    "source": "https://maths.hfut.edu.cn/info/1065/4439.htm",
+    "url": "https://maths.hfut.edu.cn/fj/555.doc",
+    "sha256": "431fa678d9e8c28cddea30a2d44b1db2c11704dcac533a07004f7d3e49471cb5"
+  },
+  {
+    "file": "附件十三、毕业设计（论文）封面.docx",
+    "source": "https://maths.hfut.edu.cn/info/1065/4439.htm",
+    "url": "https://maths.hfut.edu.cn/fj/1313.docx",
+    "sha256": "0e43a47f12996701a454c55a143d368dcc0df38758ac57a4bc05172531ff56e3"
+  },
+  {
+    "file": "合肥工业大学本科毕业设计（论文）工作实施细则.pdf",
+    "source": "https://xcjwb.hfut.edu.cn/_upload/article/files/9c/c6/519e066b447b8e5d4b1531caacb2/1b514417-001b-492d-968d-6c2ea048b9f3.pdf",
+    "url": "https://xcjwb.hfut.edu.cn/_upload/article/files/9c/c6/519e066b447b8e5d4b1531caacb2/1b514417-001b-492d-968d-6c2ea048b9f3.pdf",
+    "sha256": "47ba7cf1904f666d91dc3488a340925fb740f5123818fb4314ff8030309d5e4b"
+  },
+  {
+    "file": "HFUT_Thesis-1.0.4.zip",
+    "source": "https://github.com/HFUTTUG/HFUT_Thesis/releases/tag/v1.0.4",
+    "url": "https://codeload.github.com/HFUTTUG/HFUT_Thesis/zip/refs/tags/v1.0.4",
+    "sha256": "3291b5f4f32808c17706efacd82c106ab8cb403b334c9697436bfea683bda979"
+  },
+  {
+    "file": "HFUT_Thesis-master-20260522-41ee328.zip",
+    "source": "https://github.com/HFUTTUG/HFUT_Thesis/commit/41ee328def4bf8ee34503cb90ad92e3b17b06c5d",
+    "url": "https://codeload.github.com/HFUTTUG/HFUT_Thesis/zip/41ee328def4bf8ee34503cb90ad92e3b17b06c5d",
+    "sha256": "e2cda695bc9ce11a88ad744fe476185c1fa63255042237840c3e60343db8517c"
+  },
+  {
+    "file": "hfutthesis-doc.pdf",
+    "source": "https://ctan.org/pkg/hfutthesis",
+    "url": "https://tug.ctan.org/macros/xetex/latex/hfutthesis/hfutthesis-doc.pdf",
+    "sha256": "73e833b232b2e64cf9c7a6ada9ac009a5713f65265cccbfb7bfe7a2dfbb030d4"
+  },
+  {
+    "file": "hfutthesis-example.pdf",
+    "source": "https://ctan.org/pkg/hfutthesis",
+    "url": "https://tug.ctan.org/macros/xetex/latex/hfutthesis/hfutthesis-example.pdf",
+    "sha256": "8eef892d28b84f8131bf2de251f914eb5eb1456371593abda0ff20ebcc4e51da"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "name": "hfut-thesis-word",
+  "version": "1.0.0",
+  "private": true,
+  "description": "合肥工业大学本硕博 Word 论文起稿与排版对照（非官方）",
+  "scripts": { "build": "node build.cjs" },
+  "dependencies": { "docx": "9.6.1" }
+}

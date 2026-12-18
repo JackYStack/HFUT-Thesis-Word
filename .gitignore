@@ -1,0 +1,5 @@
+node_modules/
+originals/
+~$*
+*.tmp
+__pycache__/
